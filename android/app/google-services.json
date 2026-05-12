@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "793113055143",
+    "project_id": "safeguardher-f40f7",
+    "storage_bucket": "safeguardher-f40f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:793113055143:android:34ada1b844e709591b3082",
+        "android_client_info": {
+          "package_name": "com.example.safeguardher_flutter_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWw0JfEEW3Ix7fTvVqc_-E4EdRST5EQ8k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
